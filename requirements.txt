@@ -1,0 +1,6 @@
+# requirements.txt
+requests          # For making HTTP requests (crawling and fuzzing)
+beautifulsoup4    # For parsing HTML to extract links (crawling)
+python-nmap       # Python wrapper for nmap (if you plan to use it)
+argparse          # For handling command-line arguments
+colorama          # For adding colored output to the terminal (user-friendly)
